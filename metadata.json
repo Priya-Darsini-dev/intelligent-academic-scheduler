@@ -1,0 +1,6 @@
+{
+  "name": "Intelligent Academic Scheduler",
+  "description": "An intelligent, AI-powered system to generate automated, conflict-free, and optimized academic timetables aligned with the National Education Policy (NEP) 2020 course structure for higher education institutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
