@@ -1,20 +1,63 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Intelligent Academic Scheduler 📅
 
-# Run and deploy your AI Studio app
+## About the Project
+Intelligent Academic Scheduler is a web-based application developed to generate academic timetables automatically. It helps manage subjects, faculty, classrooms, and student groups while avoiding scheduling conflicts.
 
-This contains everything you need to run your app locally.
+## Features
+- Manage faculty, subjects, classrooms, and student groups.
+- Generate timetables automatically.
+- Avoid faculty and classroom clashes.
+- Check faculty availability and workload.
+- Schedule practical sessions in consecutive periods.
+- View and edit generated timetables.
+- Export timetables as PDF and Excel files.
 
-View your app in AI Studio: https://ai.studio/apps/89ab87a9-c7d4-4a35-b25c-06fd9d60d8e1
+## Technologies Used
+- React
+- TypeScript
+- Vite
+- Google Gemini API
+- LocalStorage
+- JavaScript
 
-## Run Locally
+## Installation
 
-**Prerequisites:**  Node.js
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Priya-Darsini-dev/intelligent-academic-scheduler/edit/main/README.md
+   ```
 
+2. Open the project folder:
+   ```bash
+   cd intelligent-academic-scheduler
+   ```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+4. Start the application:
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL in your browser.
+
+## How It Works
+1. Enter faculty, subject, classroom, and student group details.
+2. Generate the timetable.
+3. The system checks availability and scheduling constraints.
+4. View the generated timetable.
+5. Edit and download the timetable if required.
+
+## Future Enhancements
+- Database integration.
+- Improved timetable optimization.
+- Secure user authentication.
+- Better faculty workload management.
+
+## Developed By
+**Jorige Priya Darsini**
+
+B.Tech – Computer Science and Engineering (Artificial Intelligence)
